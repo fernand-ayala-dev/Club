@@ -1,0 +1,22 @@
+Mi parcial 2
+Es una app dirigida para un proyecto personal que tengo. Se trata de una aplicaion para u club de rugby donde represento 3 roles
+Administrador: maneja el club completo de la aplicación , 
+Usuario: puede registrarse, listar la info de su perfil , y ver y pagar sus cuotas mensuales
+Entrenadores: puede listar su categoria , y crear listas de asistencia por dia , para tomar presentes y ausentes.
+
+para probar ingresos admin:
+fernanda@mail.com
+contraseña: 1234
+
+para probar ingresos user:
+ciro@mail.com
+contraseña: 1234
+
+para probar ingresos entrenador:
+santi@mail.com
+contraseña: 1234
+
+Utilicé:
+backend: Node.js , express
+frotend: react . vite 
+base de datos: mongoDb

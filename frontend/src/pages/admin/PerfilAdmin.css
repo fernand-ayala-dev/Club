@@ -1,0 +1,405 @@
+main.container {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: #0c0c0caa;
+}
+
+.admin-content h1 {
+  text-align: center;
+  color: #eaedf3;
+}
+.admin-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  padding: 1rem;
+}
+
+.admin-buttons button {
+   padding: 8px 10px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  border: solid 2px #0389ff;
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: 0.3s all ease;
+  color: #f6f7f7;
+  background-color: #0389ff;
+  width: 25%;
+}
+
+.admin-buttons button:hover {
+  background-color: #0071e2;
+  color: #edf2f5;
+  transform: translateY(-2px);
+}
+.admin-buttons button.active {
+  background-color: #1565a7;
+  color: #edf2f5;
+  border-bottom: solid 0.5rem #0389ff;
+  transform: translateY(-1px);
+}
+
+
+.usuario-card-base {
+  background-color: #14141494;
+  border-radius: 3rem 0 3rem  0;
+  box-shadow: 0 4px 8px rgba(5, 156, 238, 0.954);
+  padding: 15px 20px;
+  margin-top: 2rem;
+  color: #e9f0ff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.usuario-card-base:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Colores según rol */
+.card-user {
+ box-shadow: 0 4px 8px #059ceef3;
+}
+
+.card-entrenador {
+  box-shadow: 0 4px 8px #f16c0d;
+  
+}
+.card-entrenador h3 {
+  color: #f16c0d;
+}
+.card-user h3 {
+  color: #0389ff;
+  border-bottom: 1px solid #0389ff;
+}
+
+.usuario-card-base h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.6rem;
+  font-weight: 900;
+  text-transform: uppercase;
+ 
+  text-align: center;
+}
+
+
+.detalle-usuario {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+  font-size: 0.95rem;
+  color: #555;
+  
+}
+
+
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul li {
+  margin: 0;
+  padding: 0;
+  text-transform: capitalize;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.usuario-card-base strong {
+  font-size: 1rem;
+  text-transform:uppercase;
+}
+
+
+.acciones {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+
+.acciones button {
+  padding: 8px 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: solid 2px #0389ff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s all ease;
+  color: #f6f7f7;
+  background-color: #0389ff;
+  
+}
+
+.acciones button:hover {
+  background-color: #31313128;
+  border: solid 2px #696a6b;
+  color: #edf2f5;
+  transform: translateY(-2px);
+}
+
+/* Estilo para el detalle */
+.detalle-usuario {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #e9f0ff;
+}
+
+/* Contenedor de lista de usuarios */
+.usuariosList {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Modal overlay para eliminación o edición (opcional) */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalContent {
+  background-color: #0d0d0d;
+  padding: 20px 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px #0389ff;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+}
+
+.modalContent p {
+  margin-bottom: 15px;
+}
+
+.modalContent button {
+  margin: 0 5px;
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.modalContent button:first-child {
+  background-color: #f44336;
+  color: #fff;
+}
+
+.modalContent button:last-child {
+  background-color: #ccc;
+  color: #333;
+}
+
+.cuotas-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 10px;
+  max-width: 500px;
+  margin: 0 auto;  
+}
+
+.cuota-card {
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  padding: 12px 16px;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.cuota-card:hover {
+  transform: translateY(-2px);
+}
+
+.cuota-card.pagada {
+  background-color: #f0fdf4; 
+  border-color: #a7f3d0;
+}
+
+.cuota-card p {
+  margin: 4px 0;
+}
+
+.estado {
+  font-weight: bold;
+  color: #ef4444;
+}
+
+.cuota-card.pagada .estado {
+  color: #059669;
+}
+
+.mensaje {
+  background-color: #d1fae5; 
+  color: #065f46; 
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.no-cuotas {
+  font-style: italic;
+  color: #6b7280; 
+}
+
+
+.mensaje {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: 1px solid #c3e6cb;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+
+
+/* Botón de pago */
+.btn-pagar,
+.btn-asignar {
+  padding: 8px 15px;
+  background-color: #08b617;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.btn-pagar:hover,
+.btn-asignar:hover {
+  background-color: #035f2c;
+}
+
+/* Encabezados */
+.titulo {
+  margin-bottom: 1rem;  
+  border-bottom: 1px solid #0daee9;
+  padding: 5px;
+  color:#0daee9;
+  text-align: center;
+}
+
+/* Contenedor principal */
+.container-asignar,
+.container-cuotas {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px 25px;   
+  border: 0.1rem solid #059ceef3;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+.container-cuotas form{
+  background-color: #1b1b1b;
+  border:none;
+  box-shadow: 0 8px 20px #059ceef3;
+}
+/* Título */
+.container-asignar h3,
+.container-cuotas h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #dddfe3; 
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+/* Filas del formulario */
+.row-asignar {
+  display: block;
+  justify-items: center;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Columnas */
+.row-asignar > div {
+  flex: 1 1 250px;
+}
+
+/* Labels personalizados */
+.row-asignar label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+ color: #e9f0ff; 
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.row-asignar select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 3px solid #5dade2;
+  background-color: #dad7d7;
+  font-size: 0.95rem;
+  color: #2c3e50;
+  transition: all 0.3s ease;
+}
+
+.row-asignar select:focus {
+  border-color: #5dade2;
+  box-shadow: 0 0 5px rgba(93, 173, 226, 0.5);
+  outline: none;
+}
+
+.btn-asignar {
+  display: block;
+  margin: auto;
+}
+
+/* Mensaje */
+.mensajeCorrecto {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: 500;
+  color: #e5e9e7;
+  background-color: #068a11;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+.errorSmall {
+  color: red;
+  font-size: 12px;
+  margin-top: 3px;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .admin-buttons {
+    flex-direction: column; /* vertical */
+    align-items: center;
+  }
+
+  .admin-buttons button {
+    width: 100%; /* ocupa más ancho en móvil */
+    margin-bottom: 10px;
+  }
+  .admin-content .btn-asignar button {
+    width: 100%;
+  }
+}

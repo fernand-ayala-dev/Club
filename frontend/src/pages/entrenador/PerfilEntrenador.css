@@ -1,0 +1,164 @@
+/* --- TARJETAS PRINCIPALES (Asistencia y Categoría) --- */
+.asistencia,
+.categoria-card {
+  background: #d5e1f6;
+  border-radius: 12px;
+  padding: 20px;
+  width: 100%;
+  margin: 0 auto 25px auto; /* Centrado */
+  list-style: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border-left: 4px solid #0d6efd; /* Azul Bootstrap */
+}
+
+
+
+/* --- Header de asistencia --- */
+.asistencia-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.asistencia-header p {
+  margin: 0;
+}
+
+
+.asistencia ul {
+  margin-top: 15px;
+  padding-left: 0;
+}
+
+.asistencia ul li {
+  list-style: none;
+  padding: 10px 12px;
+  background: #f7f7f7;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.categoria-card ul.list-group {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.categoria-card .list-group-item {
+  padding: 12px 15px;
+  font-size: 15px;
+}
+
+.categoria-card h3 {
+  font-weight: 600;
+}
+
+/* --- PERFIL ENTRENADOR --- */
+.perfil-entrenador {
+  max-width: 800px;
+  width: 100%;
+  margin: 30px auto;
+  background: #111111;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(245, 100, 10, 0.975);
+}
+
+.perfil-entrenador h2, h1 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+  text-align: center;
+  color: #e8f5e9;
+}
+.lista{
+  border-radius: 14px;
+  background-color: rgb(222, 114, 37);
+  padding:2rem;
+  margin-bottom: 2rem;
+}
+.perfil-entrenador h3 {
+  margin-top: 25px;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.perfil-entrenador ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+  
+}
+
+.perfil-entrenador > ul > li {
+  background: #f8f9fa;
+  padding: 18px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.perfil-entrenador > ul > li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+.perfil-entrenador li strong {
+  font-size: 1.1rem;
+}
+
+.perfil-entrenador li ul {
+  margin-top: 10px;
+}
+
+.perfil-entrenador li ul li {
+  background: #fff;
+  padding: 10px 14px;
+  margin: 6px 0;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+}
+
+/* Botón */
+.perfil-entrenador button {
+  margin-top: 12px;
+  padding: 10px 16px;
+  background: #2d9005;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s ease;
+}
+
+
+.asistencia-ultima {
+  border-left: 6px solid #198754 !important; 
+  background: #e8f5e9 !important;  
+  box-shadow: 0 4px 12px rgba(0, 128, 0, 0.15) !important;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .perfil-entrenador {
+    padding: 20px;
+  }
+
+  .perfil-entrenador > ul > li {
+    padding: 15px;
+  }
+
+  .perfil-entrenador li ul li {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
